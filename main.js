@@ -36,7 +36,7 @@ function formatNumber(num) {
   return sign + formatted + suffixes[tier];
 }
 function getPoint() {
-    points += upgrade * Math.pow(prestigeMulti,rebirth)
+    points += upgrade * Math.pow(prestigeMulti,rebirth) * Math.pow(rebirth,2)
     document.getElementById("prestigeButton").innerHTML = "Prestige and get " +  formatNumber(points / 10000) + " prestige points (" + formatNumber(Math.sqrt(points / 10000)) + " multiplier)<br> You need at least 10K points to prestige"
     document.getElementById("pointCounter").innerHTML = "Points : " + formatNumber(points) + " points"
     document.getElementById("rebirthButton").innerHTML = "Rebirth to get " +  formatNumber(Math.log10(points / 1000000000)) + " rebirth points. Your prestige multiplier is raised to the power of your rebirth points <br>You need at least 1B points to rebirth"
