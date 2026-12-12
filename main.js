@@ -68,8 +68,8 @@ function getPrestige() {
     }
 }
 function getRebirth() {
-    if (points >= 1000000000) {
-        rebirth = Math.log10(points / 1000000000)
+    if (points >= 1000000) {
+        rebirth = Math.log10(points / 1000000)
         prestige = 1
         prestigeMulti = 1
         upgrade = 1
